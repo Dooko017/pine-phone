@@ -24,7 +24,7 @@ export default async function PhonesDetail({ params }) {
         <Link href="/phones" className="text-blue-500 underline ">
           ← Утаснууд руу буцах
         </Link>
-        <div className="bg-white w-[1100px] rounded-2xl p-8 mt-6 grid grid-cols-2 gap-8">
+        <div className="bg-white w-full max-w-[1100px] rounded-2xl p-8 mt-6 grid grid-cols-1 md: grid-cols-2 gap-8">
           <img src={phone.thumbnail} />
           <div>
             <h1 className="text-gray-400 font-semibold uppercase">
